@@ -963,6 +963,14 @@ header {
   text-align: center;
   color: #010a20;
 }
+@media screen and (min-width: 1200px) {
+  .getting-title {
+    text-align: left;
+    padding-left: 300px;
+    margin-bottom: 44px;
+  }
+}
+
 .getting-circle {
   margin-top: 32px;
   width: 56px;
@@ -992,6 +1000,12 @@ header {
   padding: 0;
 }
 
+@media screen and (min-width: 1200px) {
+  .getting-list-li {
+    margin-top: 80px;
+  }
+}
+
 .getting-list-mini-title {
   /* Mobile H2 */
   font-family: "DM Sans";
@@ -1003,6 +1017,12 @@ header {
   text-align: center;
   /* Blue - Background */
   color: #010a20;
+}
+@media screen and (min-width: 1200px) {
+  .getting-list-mini-title {
+    text-align: left;
+    padding-left: 380px;
+  }
 }
 
 .getting-list-text {
@@ -1018,6 +1038,11 @@ header {
   /* Light Text */
   color: rgba(21, 20, 57, 0.4);
 }
+@media screen and (min-width: 1200px) {
+  .getting-list-text {
+    display: none;
+  }
+}
 
 .getting-list-link {
   /* Mobile Paragraph 1 */
@@ -1032,6 +1057,11 @@ header {
   padding-left: 115px;
   /* Main Red */
   color: #dd2242;
+}
+@media screen and (min-width: 1200px) {
+  .getting-list-link {
+    display: none;
+  }
 }
 
 .getting-circle-up {
@@ -1050,6 +1080,12 @@ header {
   transform: translate(-50%, 85%);
   text-align: center;
 }
+@media screen and (min-width: 1200px) {
+  .getting-circle-up {
+    left: 95%;
+    transform: translate(-95%, 85%);
+  }
+}
 
 .getting-svg {
   width: 38px;
@@ -1060,6 +1096,62 @@ header {
 .ppp {
   margin-top: 32px;
   margin-bottom: 40px;
+}
+@media screen and (min-width: 1200px) {
+  .ppp {
+    padding-left: 385px;
+  }
+}
+
+.get-button {
+  display: block;
+  margin: 0 auto;
+  margin-top: 37px;
+  width: 210px;
+  height: 64px;
+  padding: 16px 24px;
+  gap: 24px;
+  background: #dd2242;
+  border-radius: 32px;
+  /* Learn More */
+  /* CTA */
+  font-family: "DM Sans";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 150%;
+  /* identical to box height, or 27px */
+  text-align: center;
+  color: #ffffff;
+  justify-content: center;
+}
+
+@media screen and (max-width: 1199px) {
+  .uio {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 1199px) {
+  .getting-list-texttt {
+    display: none;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .getting-list-texttt {
+    /* Mobile Paragraph 1 */
+    font-family: "DM Sans";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    /* or 150% */
+    text-align: left;
+    letter-spacing: 0.5px;
+    /* Light Text */
+    color: rgba(21, 20, 57, 0.4);
+    padding-left: 380px;
+  }
 }
 
 footer {

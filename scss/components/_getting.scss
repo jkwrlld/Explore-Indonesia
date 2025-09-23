@@ -16,6 +16,9 @@
 
   color: #010a20;
   @media screen and (min-width: 1200px) {
+    text-align: left;
+    padding-left: 300px;
+    margin-bottom: 44px;
   }
 }
 
@@ -46,6 +49,12 @@
   padding: 0;
 }
 
+.getting-list-li {
+  @media screen and (min-width: 1200px) {
+    margin-top: 80px;
+  }
+}
+
 .getting-list-mini-title {
   /* Mobile H2 */
   font-family: "DM Sans";
@@ -58,6 +67,10 @@
 
   /* Blue - Background */
   color: #010a20;
+  @media screen and (min-width: 1200px) {
+    text-align: left;
+    padding-left: 380px;
+  }
 }
 
 .getting-list-text {
@@ -73,6 +86,9 @@
 
   /* Light Text */
   color: rgba(21, 20, 57, 0.4);
+  @media screen and (min-width: 1200px) {
+    display: none;
+  }
 }
 
 .getting-list-link {
@@ -89,6 +105,9 @@
 
   /* Main Red */
   color: #dd2242;
+  @media screen and (min-width: 1200px) {
+    display: none;
+  }
 }
 
 .getting-circle-up {
@@ -106,6 +125,10 @@
   left: 50%;
   transform: translate(-50%, 85%);
   text-align: center;
+  @media screen and (min-width: 1200px) {
+    left: 95%;
+    transform: translate(-95%, 85%);
+  }
 }
 
 .getting-svg {
@@ -117,4 +140,60 @@
 .ppp {
   margin-top: 32px;
   margin-bottom: 40px;
+  @media screen and (min-width: 1200px) {
+    padding-left: 385px;
+  }
+}
+
+.get-button {
+  display: block;
+  margin: 0 auto;
+  margin-top: 37px;
+  width: 210px;
+  height: 64px;
+  padding: 16px 24px;
+  gap: 24px;
+
+  background: #dd2242;
+  border-radius: 32px;
+
+  /* Learn More */
+
+  /* CTA */
+  font-family: "DM Sans";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 150%;
+  /* identical to box height, or 27px */
+  text-align: center;
+  color: #ffffff;
+  justify-content: center;
+}
+
+.uio {
+  @media screen and (max-width: 1199px) {
+    display: none;
+  }
+}
+
+.getting-list-texttt {
+  @media screen and (max-width: 1199px) {
+    display: none;
+  }
+  @media screen and (min-width: 1200px) {
+    /* Mobile Paragraph 1 */
+    font-family: "DM Sans";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    /* or 150% */
+    text-align: left;
+    letter-spacing: 0.5px;
+
+    /* Light Text */
+    color: rgba(21, 20, 57, 0.4);
+    padding-left: 380px;
+  }
 }
