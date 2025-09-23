@@ -19,6 +19,14 @@
   color: #010a20;
   padding-left: 38px;
   margin-bottom: 20px;
+  @media screen and (min-width: 1200px) {
+    font-size: 60px;
+    line-height: 150%;
+    padding-left: 360px;
+
+    /* Blue - Background */
+    color: #010a20;
+  }
 }
 
 .gallery-text {
@@ -35,6 +43,17 @@
   /* Paragraph Dark */
   color: #6f7787;
   margin-bottom: 37px;
+  @media screen and (min-width: 1200px) {
+    height: 47px;
+
+    font-size: 18px;
+    line-height: 28px;
+    /* or 156% */
+    letter-spacing: 0.01em;
+    padding-left: 15px;
+    /* Paragraph Dark */
+    color: #6f7787;
+  }
 }
 
 .gallery-list {
@@ -43,14 +62,46 @@
   padding: 0;
   margin: 0;
   list-style: none;
+  @media screen and (min-width: 1200px) {
+    column-count: 3; /* на десктопе 3 колонки */
+    column-gap: 20px; /* расстояние между колонками */
+    padding: 0;
+    margin: 0 auto;
+    list-style: none;
+    max-width: 470px;
+    justify-content: center;
+  }
 }
 
 .gallery-list-li {
   margin-bottom: 16px;
+  @media screen and (min-width: 1200px) {
+    margin-bottom: 20px;
+    break-inside: avoid;
+    text-align: center;
+  }
 }
 
 .gallery-photo {
   width: 100%;
   display: block;
   border-radius: 12px;
+  @media screen and (min-width: 1200px) {
+    width: 100%;
+    display: block;
+    border-radius: 12px;
+    object-fit: cover;
+  }
+}
+
+@media (max-width: 992px) {
+  .gallery-list {
+    column-count: 2;
+  }
+}
+
+@media (max-width: 576px) {
+  .gallery-list {
+    column-count: 1;
+  }
 }

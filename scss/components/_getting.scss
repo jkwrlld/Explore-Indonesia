@@ -55,6 +55,12 @@
   }
 }
 
+.getting-list-li picture {
+  @media screen and (min-width: 1200px) {
+    flex-shrink: 0;
+  }
+}
+
 .getting-list-mini-title {
   /* Mobile H2 */
   font-family: "DM Sans";
@@ -141,7 +147,7 @@
   margin-top: 32px;
   margin-bottom: 40px;
   @media screen and (min-width: 1200px) {
-    padding-left: 385px;
+    padding-left: 380px;
   }
 }
 

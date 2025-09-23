@@ -868,6 +868,9 @@ header {
   }
 }
 
+.videos-img1 {
+  width: 314px;
+}
 @media (min-width: 1200px) {
   .videos-img1 {
     width: 1056px;
@@ -910,6 +913,15 @@ header {
   padding-left: 38px;
   margin-bottom: 20px;
 }
+@media screen and (min-width: 1200px) {
+  .gallery-title {
+    font-size: 60px;
+    line-height: 150%;
+    padding-left: 360px;
+    /* Blue - Background */
+    color: #010a20;
+  }
+}
 
 .gallery-text {
   /* Mobile Paragraph 1 */
@@ -925,6 +937,18 @@ header {
   color: #6f7787;
   margin-bottom: 37px;
 }
+@media screen and (min-width: 1200px) {
+  .gallery-text {
+    height: 47px;
+    font-size: 18px;
+    line-height: 28px;
+    /* or 156% */
+    letter-spacing: 0.01em;
+    padding-left: 15px;
+    /* Paragraph Dark */
+    color: #6f7787;
+  }
+}
 
 .gallery-list {
   -moz-column-count: 2;
@@ -935,9 +959,30 @@ header {
   margin: 0;
   list-style: none;
 }
+@media screen and (min-width: 1200px) {
+  .gallery-list {
+    -moz-column-count: 3;
+         column-count: 3; /* на десктопе 3 колонки */
+    -moz-column-gap: 20px;
+         column-gap: 20px; /* расстояние между колонками */
+    padding: 0;
+    margin: 0 auto;
+    list-style: none;
+    max-width: 470px;
+    justify-content: center;
+  }
+}
 
 .gallery-list-li {
   margin-bottom: 16px;
+}
+@media screen and (min-width: 1200px) {
+  .gallery-list-li {
+    margin-bottom: 20px;
+    -moz-column-break-inside: avoid;
+         break-inside: avoid;
+    text-align: center;
+  }
 }
 
 .gallery-photo {
@@ -945,7 +990,28 @@ header {
   display: block;
   border-radius: 12px;
 }
+@media screen and (min-width: 1200px) {
+  .gallery-photo {
+    width: 100%;
+    display: block;
+    border-radius: 12px;
+    -o-object-fit: cover;
+       object-fit: cover;
+  }
+}
 
+@media (max-width: 992px) {
+  .gallery-list {
+    -moz-column-count: 2;
+         column-count: 2;
+  }
+}
+@media (max-width: 576px) {
+  .gallery-list {
+    -moz-column-count: 1;
+         column-count: 1;
+  }
+}
 .getting {
   background-color: #dce8f2;
   padding-top: 69px;
@@ -1003,6 +1069,12 @@ header {
 @media screen and (min-width: 1200px) {
   .getting-list-li {
     margin-top: 80px;
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .getting-list-li picture {
+    flex-shrink: 0;
   }
 }
 
@@ -1099,7 +1171,7 @@ header {
 }
 @media screen and (min-width: 1200px) {
   .ppp {
-    padding-left: 385px;
+    padding-left: 380px;
   }
 }
 
